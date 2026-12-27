@@ -1,0 +1,15 @@
+{
+  "name": "UltraBoxy",
+  "description": "Optimized BoxyTV provider for Nuvio",
+  "version": "1.0.1",
+  "providers": [
+    {
+      "id": "ultraboxy",
+      "name": "UltraBoxy",
+      "version": "1.0.1",
+      "filename": "UltraBoxy.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "tv"]
+    }
+  ]
+}
