@@ -1,9 +1,0 @@
-{
-  "name": "ultraboxy",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Full-quality Nuvio provider optimization",
-  "main": "UltraBoxy.js",
-  "scripts": {"test": "node --test test/*.test.js", "check": "node --check UltraBoxy.js"},
-  "engines": {"node": ">=18"}
-}
