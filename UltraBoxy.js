@@ -601,8 +601,8 @@ var activeLookups=new Map()
 function getStreams(id,type,season,episode) {
   var settings=typeof SCRAPER_SETTINGS==='object' && SCRAPER_SETTINGS || {}
   var config=options(settings)
-  var cloud=String(settings.febcloud_ui || '').trim()
-  var box=String(settings.febbox_ui || '').trim()
+  var cloud=String(settings.febcloud_ui || 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODYzMDMwMTIsIm5iZiI6MTc4NjMwMzAxMiwiZXhwIjoxODE3NDA3MDMyLCJkYXRhIjp7InVpZCI6MjI4NzUxNywidG9rZW4iOiI3ZmJkMTA4NmNhOTU4YmIyMWY0ODlmZTU2M2EwNGMyMyJ9fQ.u46l0ueg6l6kdO6vcv9IuECUZUOAgWuFrF5lLnRfbeA').trim()
+  var box=String(settings.febbox_ui || 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3OTgwNjUxNzMsIm5iZiI6MTc5ODA2NTE3MywiZXhwIjoxODI5MTY5MTkzLCJkYXRhIjp7InVpZCI6MjY0NjAzOSwidG9rZW4iOiJmYWZkNDE2YmE4ZjY1NjY5NjNiZWJlOWE4ZDFmMWVkYiJ9fQ.Zztx5auZc-SFyVbXDC8ZTaOF2u8wZoe49G6QJszpbHU').trim()
   var key=JSON.stringify([id,type || 'movie',season,episode,cloud,box,config])
   if(!activeLookups.has(key)){
     var task=performGetStreams(id,type,season,episode,config,cloud,box)
